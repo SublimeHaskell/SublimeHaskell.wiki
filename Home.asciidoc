@@ -1,1 +1,0 @@
-Love this package but I can't figure out how to kill a Haskell program (from inside Sublime) that's running indefinitely, e.g. one that's acting as webserver. I have to open a terminal window and kill the pid.
